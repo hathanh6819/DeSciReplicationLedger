@@ -1,0 +1,2 @@
+SYNTHETIC RAW-DATA SUMMARY.
+The bounded demonstration dataset contains 180 complete simulated observations: 90 intervention and 90 control. The observed intervention-minus-control primary effect is positive 490 milli-units. No observations are omitted after simulation, and this summary does not represent human or clinical participant data.

@@ -1,0 +1,2 @@
+SYNTHETIC REPLICATION PROTOCOL.
+The replication uses the same simulated population, intervention A, control, primary biomarker endpoint, measurement scale, exclusion rule, and preregistered comparison described by the synthetic original study. The simulated sample contains 180 complete observations and the primary endpoint is evaluated once without subgroup substitution.

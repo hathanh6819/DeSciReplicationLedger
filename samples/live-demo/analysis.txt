@@ -1,0 +1,2 @@
+SYNTHETIC ANALYSIS REPORT.
+The preregistered primary comparison was applied to all 180 simulated observations. The replicated effect direction is positive and the effect size is 490 milli-units, which differs from the registered 500 milli-unit claim by 2 percent and is inside the declared 15 percent tolerance. The sample size exceeds the registered minimum of 100.

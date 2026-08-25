@@ -1,0 +1,2 @@
+SYNTHETIC ORIGINAL STUDY FOR DESCI REPLICATION LEDGER TESTING.
+Primary claim: under the documented synthetic protocol, intervention A reduces the simulated biomarker by a positive effect size of 500 milli-units compared with control. The registered minimum sample size is 100 and the acceptable replication tolerance is 1500 basis points. This artifact is test data only; it is not a publication or medical claim.
